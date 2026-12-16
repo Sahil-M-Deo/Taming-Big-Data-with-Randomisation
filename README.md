@@ -34,7 +34,7 @@ Expect about 5–6 hours a week, plus 2–3 optional hours for those who want to
 | File | What it is |
 |---|---|
 | [Theory sheet](week0/Week0_Theory_Python_NumPy_Probability.pdf) | Python for C++ programmers, NumPy, memory, and the probability the rest of the course relies on |
-| [Setting up your own machine](week0/Week0_Setup_Your_Machine.pdf) | Optional but recommended: WSL, Python, VS Code and git on your laptop |
+| [Setting up your own machine](setup/Week0_Setup_Your_Machine.pdf) | Optional but recommended: WSL, Python, VS Code and git on your laptop |
 
 ## Getting updates
 
