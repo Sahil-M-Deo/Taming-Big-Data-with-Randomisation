@@ -12,7 +12,7 @@ One week is released at a time. Each week has a **theory sheet** (PDF) and a **n
 
 | Week | Topic | Theory sheet | Notebook |
 |---|---|---|---|
-| 0 | Python, NumPy and probability | [Released](week0/Week0_Theory_Python_NumPy_Probability.pdf) | [Open in Colab](https://colab.research.google.com/github/Sahil-M-Deo/Taming-Big-Data-with-Randomisation/blob/main/week0/Week0_Python_NumPy_Probability.ipynb) |
+| 0 | Python, NumPy and probability | [Released](week0/Week0_Theory_Python_NumPy_Probability.pdf) | [Released](https://colab.research.google.com/github/Sahil-M-Deo/Taming-Big-Data-with-Randomisation/blob/main/week0/Week0_Python_NumPy_Probability.ipynb) |
 | 1 | Streams and reservoir sampling | Coming soon | Coming soon |
 | 2 | Bloom filters | Coming soon | Coming soon |
 | 3 | Count-Min sketch and Misra–Gries | Coming soon | Coming soon |
