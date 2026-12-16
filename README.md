@@ -12,7 +12,7 @@ One week is released at a time. Each week has a **theory sheet** (PDF) and a **n
 
 | Week | Topic | Theory sheet | Notebook |
 |---|---|---|---|
-| 0 | Python, NumPy and probability | [Released](week0/Week0_Theory_Python_NumPy_Probability.pdf) | Coming soon |
+| 0 | Python, NumPy and probability | [Released](week0/Week0_Theory_Python_NumPy_Probability.pdf) | [Open in Colab](https://colab.research.google.com/github/Sahil-M-Deo/Taming-Big-Data-with-Randomisation/blob/main/week0/Week0_Python_NumPy_Probability.ipynb) |
 | 1 | Streams and reservoir sampling | Coming soon | Coming soon |
 | 2 | Bloom filters | Coming soon | Coming soon |
 | 3 | Count-Min sketch and Misra–Gries | Coming soon | Coming soon |
@@ -34,6 +34,7 @@ Expect about 5–6 hours a week, plus 2–3 optional hours for those who want to
 | File | What it is |
 |---|---|
 | [Theory sheet](week0/Week0_Theory_Python_NumPy_Probability.pdf) | Python for C++ programmers, NumPy, memory, and the probability the rest of the course relies on |
+| [Notebook (open in Colab)](https://colab.research.google.com/github/Sahil-M-Deo/Taming-Big-Data-with-Randomisation/blob/main/week0/Week0_Python_NumPy_Probability.ipynb) | The drills: real Bluesky data, NumPy, and simulations of the probability in the theory sheet |
 | [Setting up your own machine](setup/Week0_Setup_Your_Machine.pdf) | Optional but recommended: WSL, Python, VS Code and git on your laptop |
 
 ## Getting updates
